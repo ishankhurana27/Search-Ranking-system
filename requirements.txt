@@ -1,0 +1,23 @@
+# ---- Core Backend ----
+fastapi
+uvicorn
+
+# ---- Data & Utilities ----
+pandas
+numpy
+faker
+
+# ---- Retrieval & Ranking ----
+scikit-learn
+joblib
+
+# ---- Semantic Reranking (Optional) ----
+sentence-transformers
+torch
+
+# ---- Evaluation & Plotting ----
+matplotlib
+
+# ---- Benchmarking & Monitoring ----
+locust
+psutil
